@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Memory Game</title>
+    <link rel="stylesheet" href="node_modules/bootstrap/dist/css/bootstrap.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- header-image -->
+    <header class="d-flex justify-content-center mb-4 mt-3">
+        <div id="header">
+            <img src="assets/images/memory.png" alt="">
+        </div>
+    </header>
+
+    <!-- progress-bar-part -->
+    <div class="container w-100 mb-3 mt-3">
+        <div class="row-cols-10 justify-content-center">
+            <div class="progress" role="progressbar" aria-label="Warning example" aria-valuenow="0" aria-valuemin="0"
+                aria-valuemax="100">
+                <div class="progress-bar progress-bar-animated text-bg-warning" style="width: 0%">
+                    0%
+                </div>
+            </div>
+        </div>
+
+        <!-- cards-section -->
+        <div class="container d-flex flex-column align-items-center">
+            <div class="row-cols-10 justify-content-center fixed-height mb-3">
+                <img class="flippingCards" src="assets/images/colored_card_back.png" alt=""
+                    onclick="changeImage(this, 0)">
+                <img class="flippingCards" src="assets/images/colored_card_back.png" alt=""
+                    onclick="changeImage(this, 1)">
+                <img class="flippingCards" src="assets/images/colored_card_back.png" alt=""
+                    onclick="changeImage(this, 2)">
+                <img class="flippingCards" src="assets/images/colored_card_back.png" alt=""
+                    onclick="changeImage(this, 3)">
+                <img class="flippingCards" src="assets/images/colored_card_back.png" alt=""
+                    onclick="changeImage(this, 4)">
+                <img class="flippingCards" src="assets/images/colored_card_back.png" alt=""
+                    onclick="changeImage(this, 5)">
+                <img class="flippingCards" src="assets/images/colored_card_back.png" alt=""
+                    onclick="changeImage(this, 6)">
+                <img class="flippingCards" src="assets/images/colored_card_back.png" alt=""
+                    onclick="changeImage(this, 7)">
+                <img class="flippingCards" src="assets/images/colored_card_back.png" alt=""
+                    onclick="changeImage(this, 8)">
+                <img class="flippingCards" src="assets/images/colored_card_back.png" alt=""
+                    onclick="changeImage(this, 9)">
+                <img class="flippingCards" src="assets/images/colored_card_back.png" alt=""
+                    onclick="changeImage(this, 10)">
+                <img class="flippingCards" src="assets/images/colored_card_back.png" alt=""
+                    onclick="changeImage(this, 11)">
+                <img class="flippingCards" src="assets/images/colored_card_back.png" alt=""
+                    onclick="changeImage(this, 12)">
+                <img class="flippingCards" src="assets/images/colored_card_back.png" alt=""
+                    onclick="changeImage(this, 13)">
+                <img class="flippingCards" src="assets/images/colored_card_back.png" alt=""
+                    onclick="changeImage(this, 14)">
+                <img class="flippingCards" src="assets/images/colored_card_back.png" alt=""
+                    onclick="changeImage(this, 15)">
+                <img class="flippingCards" src="assets/images/colored_card_back.png" alt=""
+                    onclick="changeImage(this, 16)">
+                <img class="flippingCards" src="assets/images/colored_card_back.png" alt=""
+                    onclick="changeImage(this, 17)">
+                <img class="flippingCards" src="assets/images/colored_card_back.png" alt=""
+                    onclick="changeImage(this, 18)">
+                <img class="flippingCards" src="assets/images/colored_card_back.png" alt=""
+                    onclick="changeImage(this, 19)">
+            </div>
+        </div>
+
+        <!-- pop-up window at the end of the game  -->
+        <div class="modal fade" id="winModal" tabindex="-1">
+            <div class="modal-dialog modal-dialog-centered">
+                <div class="modal-content">
+                    <div class="modal-header justify-content-center border-0">
+                        <h2 class="modal-title fw-bold">Game Over!</h2>
+                    </div>
+                    <div class="modal-body text-center">
+                        <p class="fs-5">Congratulations! You found all pairs!</p>
+                    </div>
+                    <div class="modal-footer justify-content-center border-0">
+                        <button type="button" class="btn btn-warning px-4 py-2 fs-5" onclick="restartGame()">
+                            Restart Game
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+
+        <script src="node_modules/bootstrap/dist/js/bootstrap.js"></script>
+        <script src="main.js"></script>
+</body>
+
+</html>

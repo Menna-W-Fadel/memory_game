@@ -1,0 +1,22 @@
+div#header{
+    width: 20%;
+}
+
+div#header img{
+    width: 100%;
+}
+
+.fixed-height{
+    height: 150px;
+}
+
+.fixed-height img{
+    height: 100%;
+    margin-top: 16px;
+}
+
+.fixed-height img:hover{
+    transform: scale(1.1);
+    transition: transform 0.3s ease;
+    cursor: pointer;
+}
